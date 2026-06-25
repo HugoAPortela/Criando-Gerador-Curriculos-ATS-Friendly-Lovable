@@ -1,0 +1,10 @@
+# --- Framework Web ---
+streamlit
+streamlit-sortables
+
+# --- Geração de Documentos ---
+reportlab
+python-docx
+
+# --- Manipulação de PDFs (Leitura/ATS) ---
+pypdf
