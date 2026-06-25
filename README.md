@@ -68,7 +68,3 @@ Para rodar o projeto localmente, siga os passos abaixo:
 <img width="700" height="767" alt="A web application interface for a Report Builder following ABNT standards featuring a dark sidebar on the left with language and layout settings and a main form section with input fields for author, institution, report title, subtitle, city, year, and work theme." src="https://github.com/user-attachments/assets/c88a5e25-4a4e-4c03-8e89-a14699c27ac2" />
 
 ---
-<div align="center">
-  <p><i>Desenvolvido com foco em alta performance e empregabilidade por Éverson Filipe.</i></p>
-  <p>(https://www.linkedin.com/in/eversonfilipe-agile-products-ai/)</p>
-</div>
